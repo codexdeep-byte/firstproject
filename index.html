@@ -1,0 +1,105 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="weather-app">
+
+        <div class="weather-card">
+
+            <h1>🌤️ Weather App</h1>
+            <p class="subtitle">Check the current weather anywhere</p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="locationInput"
+                    placeholder="Enter city e.g. London"
+                    autocomplete="off"
+                >
+
+                <button id="searchButton">
+                    Search
+                </button>
+            </div>
+
+            <p id="errorMessage" class="error"></p>
+
+            <div id="weatherResult" class="weather-result hidden">
+
+                <div class="location">
+                    <h2 id="locationName">London</h2>
+                    <p id="countryName">United Kingdom</p>
+                </div>
+
+                <img
+                    id="weatherIcon"
+                    src=""
+                    alt="Weather condition"
+                    class="weather-icon"
+                >
+
+                <div class="temperature">
+                    <span id="temperature">--</span>
+                    <span>°C</span>
+                </div>
+
+                <p id="condition" class="condition">
+                    --
+                </p>
+
+                <div class="weather-details">
+
+                    <div class="detail">
+                        <span>🌡️</span>
+                        <div>
+                            <small>Feels like</small>
+                            <strong id="feelsLike">--°C</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span>💧</span>
+                        <div>
+                            <small>Humidity</small>
+                            <strong id="humidity">--%</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span>💨</span>
+                        <div>
+                            <small>Wind</small>
+                            <strong id="wind">-- km/h</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail">
+                        <span>☀️</span>
+                        <div>
+                            <small>UV Index</small>
+                            <strong id="uv">--</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p id="lastUpdated" class="updated"></p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
